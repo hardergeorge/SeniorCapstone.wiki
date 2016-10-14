@@ -8,7 +8,7 @@ Next week we will be having our weekly meeting with our client as well as our fi
 
 ### Progress Since Last Week
 
-This week, we completed our project abstract as well as have gotten our document signed by our client. 
+This week, we completed our project abstract as well as have gotten our document signed by our client. This github repo was also created to be used for our project.
 
 ### Problems Encountered 
 
