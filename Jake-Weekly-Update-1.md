@@ -4,4 +4,9 @@ Week 3 is wrapping up and this will be the first update for our senior capstone 
 
 ### Plans for the upcoming week
 
-Next week we will continue to define requirements for our project.  
+Next week we will be having our weekly meeting with our client as well as our first meeting with our TA for the course of the school year, Vedanth Narayanan. 
+
+### Progress Since Last Week
+
+
+### Problems Encountered 
