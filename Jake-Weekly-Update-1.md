@@ -8,5 +8,8 @@ Next week we will be having our weekly meeting with our client as well as our fi
 
 ### Progress Since Last Week
 
+This week, we completed our project abstract as well as have gotten our document signed by our client. 
 
 ### Problems Encountered 
+
+No problems have been encountered so far in our project. 
