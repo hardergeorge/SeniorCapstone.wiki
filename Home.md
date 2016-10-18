@@ -1,3 +1,3 @@
 Welcome to the senior capstone wiki page for the 2017 Solar Eclipse group (#42). 
 
-[Progress Reports](https://github.com/hardergeorge/SeniorCapstone/wiki/Progress-Page)
+[Fall Progress Reports](https://github.com/hardergeorge/SeniorCapstone/wiki/Progress-Page)
