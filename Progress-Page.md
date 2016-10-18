@@ -2,7 +2,7 @@ This page will contain links to each team member's weekly progress reports
 
 ## Bret
 
-[Week 1](https://github.com/hardergeorge/SeniorCapstone/wiki/Bret-Weekly-Update-1) |
+| [Week 1](https://github.com/hardergeorge/SeniorCapstone/wiki/Bret-Weekly-Update-1) |
 [Week 2](https://github.com/hardergeorge/SeniorCapstone/wiki/Bret-Weekly-Update-2) |
 
 ## George
