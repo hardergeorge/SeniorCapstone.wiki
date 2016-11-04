@@ -13,7 +13,7 @@
 - Following a request last week from @dakoner for the Eclipse Image Processor to use GPS EXIF info
   when available, we proposed a scheme to do this which @dakoner was happy with. We incorporated this
   into our requirements document.
-- @dakoner shared our requirements with another Google engineer who is working on another part of the 
+- @dakoner shared our requirements with another Google engineer who is working on seperate part of the 
   project. This is exciting and means we really will need to stick to the requirements as stated in our
   document.
 
