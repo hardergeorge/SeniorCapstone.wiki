@@ -1,4 +1,4 @@
-# Week 5 Update-George
+# Week 6 Update-George
 
 ## Plans for upcoming week
 Next week we will likely begin working on the technical review assignment.
