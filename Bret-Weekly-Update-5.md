@@ -16,7 +16,7 @@
 
 ### Problems encountered
 
-- I was initially hesitant about picking up the extra project component listed above. After realizing that it   
+- I was initially hesitant about picking up the extra project component listed above. After realizing that it
   is very similar to some work I did at my internship this summer I felt better about this. Once that work is 
   open sourced by @dakoner, we will be able to base this new component heavily on this previous work. Our group
   talked all this over after the meeting with @dakoner and we feel confident that we can take on this extra 
