@@ -10,8 +10,10 @@
 - Began work on Eclipse Simulator 
    - Looked at computing altitude and azimuth using the SunCalc and Ephemeris libraries
    - Wrote code to detect the time of a solar eclipse given a solar eclipse (Uses Python Ephem library)
+- Finished tech. review
+- Began to work on the design document
 
 
 ### Problems Encountered
 
-We received some additional requirements regarding the collection of solar eclipse images to be processed. We talked about this requirement and it does not add too much to our project for us to be worried about.
+We initially found some problems when utilizing the Ephemeris JavaScript library. When comparing the SunCalc and Ephemeris library, it seemed that the Ephemeris library's computations were taking much longer than SunCalc's. Due to poor documentation, our client helped us realize that the functions in Ephemeris were expecting GMT times while we were just utilizing the local time. This made a huge different when computing the altitude and azimuth of the sun/moon at a given location/time.
