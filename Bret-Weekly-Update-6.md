@@ -13,7 +13,7 @@
 ### Problems encountered
 
 - Running into some issues computing eclipse time for a given location. @dakoner sent over some Python
-  code that can do this accurately, I have been unable to reproduce this entirely with JavaScript yet though.
-  I am working on converting the horizontal parallax of the moon to angular size right now.
+  code that can do this accurately, we have been unable to reproduce this entirely with JavaScript yet though.
+  We are working on converting the horizontal parallax of the moon to angular size right now.
 - We have also been running into some issues with inconsistent computations between SunCalc and Ephemeris JS.
   We are currently investigating these issues.
