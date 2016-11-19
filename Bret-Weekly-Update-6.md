@@ -1,14 +1,14 @@
 ### Plans for the coming week
 
-- Work on design document
-- Revise requirements/tech review based on updated requirements from @dakoner
-- Continue work on eclipse simulator
+- Work on design document.
+- Revise requirements/tech review based on updated requirements from @dakoner.
+- Continue work on eclipse simulator.
 
 ### Progress this week
 
-- Met with @dakoner, discussed computations for the eclipse simulator, specifically regarding how to 
+- Met with @dakoner, discussed computations for the eclipse simulator, specifically regarding how to.
   determine eclipse time for a given location. This is the time that the simulator will initialize to.
-- Began working on eclipse simulator
+- Began working on eclipse simulator.
 
 ### Problems encountered
 
