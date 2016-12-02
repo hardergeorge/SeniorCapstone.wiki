@@ -3,6 +3,7 @@
 - Finish progress report document by Sunday
 - Finish PowerPoint slides for progress report presentation by Monday
 - Record progress report presentation
+- Continue progress on eclipse simulator
 
 ### Progress this week
 
