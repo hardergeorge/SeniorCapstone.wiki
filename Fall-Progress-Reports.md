@@ -33,3 +33,8 @@
 | [Jake](https://github.com/hardergeorge/SeniorCapstone/wiki/Jake-Weekly-Update-7) |
 [Bret](https://github.com/hardergeorge/SeniorCapstone/wiki/Bret-Weekly-Update-7) |
 [George](https://github.com/hardergeorge/SeniorCapstone/wiki/George-Weekly-Update-7) |
+
+## Week 10
+| [Jake](https://github.com/hardergeorge/SeniorCapstone/wiki/Jake-Weekly-Update-8) |
+[Bret](https://github.com/hardergeorge/SeniorCapstone/wiki/Bret-Weekly-Update-8) |
+[George](https://github.com/hardergeorge/SeniorCapstone/wiki/George-Weekly-Update-8) |
