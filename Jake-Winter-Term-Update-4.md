@@ -4,6 +4,7 @@
 - Change background colors based on eclipse percentage at a certain time
   - A state of totality should result in a very dark background and hills
 - Make the front end a bit more streamlined (Prettier)
+- Mobile friendly implementation 
 
 ### Progress this week
 
