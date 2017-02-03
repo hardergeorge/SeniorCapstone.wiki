@@ -15,6 +15,5 @@
 
 ### Problems encountered
 
-- We found discrepancy between the sun/moon positions in the simulator versus Xavier's website for partial eclipse times.
-  - I.E. The times he provides for a given location differ from our computed Sun/Moon positions at the same time. 
--
+- We found discrepancy between the sun/moon positions in the simulator versus Xavier's website for partial eclipse times
+   - In other words: the times he provides for a given location differ from our computed Sun/Moon positions at the same time
