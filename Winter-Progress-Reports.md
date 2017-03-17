@@ -51,3 +51,9 @@
 | [Jake](https://github.com/hardergeorge/SeniorCapstone/wiki/Jake-Winter-Term-Update-9) |
 [Bret](https://github.com/hardergeorge/SeniorCapstone/wiki/Bret-Winter-Term-Update-9) |
 [George](https://github.com/hardergeorge/SeniorCapstone/wiki/George-Winter-Term-Update-9) |
+
+## Week 10 Updates
+
+| [Jake](https://github.com/hardergeorge/SeniorCapstone/wiki/Jake-Winter-Term-Update-10) |
+[Bret](https://github.com/hardergeorge/SeniorCapstone/wiki/Bret-Winter-Term-Update-10) |
+[George](https://github.com/hardergeorge/SeniorCapstone/wiki/George-Winter-Term-Update-10) |
