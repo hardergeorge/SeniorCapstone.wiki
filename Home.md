@@ -4,4 +4,4 @@ Welcome to the senior capstone wiki page for the 2017 Solar Eclipse group (#42).
 
 ## [Winter Progress Reports](https://github.com/hardergeorge/SeniorCapstone/wiki/winter-progress-reports)
 
-## [Winter Progress Reports](https://github.com/hardergeorge/SeniorCapstone/wiki/spring-progress-reports)
+## [Spring Progress Reports](https://github.com/hardergeorge/SeniorCapstone/wiki/spring-progress-reports)
