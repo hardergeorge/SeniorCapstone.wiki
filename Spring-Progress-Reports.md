@@ -27,3 +27,9 @@
 | [Jake](https://github.com/hardergeorge/SeniorCapstone/wiki/Jake-Spring-Term-Update-5) |
 [Bret](https://github.com/hardergeorge/SeniorCapstone/wiki/Bret-Spring-Term-Update-5) |
 [George](https://github.com/hardergeorge/SeniorCapstone/wiki/George-Spring-Term-Update-5) |
+
+## Week 6 Updates
+
+| [Jake](https://github.com/hardergeorge/SeniorCapstone/wiki/Jake-Spring-Term-Update-6) |
+[Bret](https://github.com/hardergeorge/SeniorCapstone/wiki/Bret-Spring-Term-Update-6) |
+[George](https://github.com/hardergeorge/SeniorCapstone/wiki/George-Spring-Term-Update-6) |
