@@ -1,0 +1,5 @@
+# Retrospective
+
+If I were able to tell my fall term self something it would be that I should not worry and that the project will get done. One thing I worried about at the beginning of the term was whether or not I would be able to do any of the things that we would need to get done. What I did not realize is that this is an ongoing project and things change and I can learn to do things along the way. Working on this project gave me an extremely strong understanding of web development and using/learning how to use a 3rd party API. I see these skills being useful even though my job will not be web based. I loved the development of the simulator. I thoroughly enjoyed seeing the work produce a more and more mature product. I really did not like the document revisions that I felt slowed down progress on the technical aspects of the project. If I was our client I would be very satisfied with what we as a team produced. 
+
+All in all I am extremely thankful for this experience and for my team members. I am a better engineer after having spent the year working on this project.
